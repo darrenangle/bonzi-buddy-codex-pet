@@ -1,0 +1,1286 @@
+{
+  "source": "/Users/darrenangle/Documents/Codex/2026-07-13/x/work/bonzi-source-analysis/purple.png",
+  "source_dimensions": [
+    3400,
+    3360
+  ],
+  "source_grid": {
+    "columns": 17,
+    "rows": 21,
+    "cell": [
+      200,
+      160
+    ]
+  },
+  "codex_dimensions": [
+    1536,
+    2288
+  ],
+  "codex_grid": {
+    "columns": 8,
+    "rows": 11,
+    "cell": [
+      192,
+      208
+    ]
+  },
+  "scale": 1.34,
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "note": "column 6 is the Codex neutral fallback",
+      "row": 0,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 0,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 1,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            51
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 0,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 1,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            51
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 0,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 0,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 0,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "frames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        24,
+        23
+      ],
+      "bottoms": [
+        196,
+        196,
+        196,
+        196,
+        196,
+        196,
+        196,
+        196
+      ],
+      "flip": true,
+      "note": "mirrored authentic surfboard travel so Bonzi faces screen-right",
+      "row": 1,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 20,
+          "mirrored": true,
+          "rendered_size": [
+            155,
+            181
+          ],
+          "cell_position": [
+            18,
+            15
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 21,
+          "mirrored": true,
+          "rendered_size": [
+            165,
+            168
+          ],
+          "cell_position": [
+            13,
+            28
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 22,
+          "mirrored": true,
+          "rendered_size": [
+            178,
+            157
+          ],
+          "cell_position": [
+            7,
+            39
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 23,
+          "mirrored": true,
+          "rendered_size": [
+            169,
+            147
+          ],
+          "cell_position": [
+            11,
+            49
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 24,
+          "mirrored": true,
+          "rendered_size": [
+            169,
+            170
+          ],
+          "cell_position": [
+            11,
+            26
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 25,
+          "mirrored": true,
+          "rendered_size": [
+            163,
+            163
+          ],
+          "cell_position": [
+            14,
+            33
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 24,
+          "mirrored": true,
+          "rendered_size": [
+            169,
+            170
+          ],
+          "cell_position": [
+            11,
+            26
+          ]
+        },
+        {
+          "column": 7,
+          "source_frame": 23,
+          "mirrored": true,
+          "rendered_size": [
+            169,
+            147
+          ],
+          "cell_position": [
+            11,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "frames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        24,
+        23
+      ],
+      "bottoms": [
+        196,
+        196,
+        196,
+        196,
+        196,
+        196,
+        196,
+        196
+      ],
+      "note": "authentic surfboard travel so Bonzi faces screen-left",
+      "row": 2,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 20,
+          "mirrored": false,
+          "rendered_size": [
+            155,
+            181
+          ],
+          "cell_position": [
+            18,
+            15
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 21,
+          "mirrored": false,
+          "rendered_size": [
+            165,
+            168
+          ],
+          "cell_position": [
+            13,
+            28
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 22,
+          "mirrored": false,
+          "rendered_size": [
+            178,
+            157
+          ],
+          "cell_position": [
+            7,
+            39
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 23,
+          "mirrored": false,
+          "rendered_size": [
+            169,
+            147
+          ],
+          "cell_position": [
+            11,
+            49
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 24,
+          "mirrored": false,
+          "rendered_size": [
+            169,
+            170
+          ],
+          "cell_position": [
+            11,
+            26
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 25,
+          "mirrored": false,
+          "rendered_size": [
+            163,
+            163
+          ],
+          "cell_position": [
+            14,
+            33
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 24,
+          "mirrored": false,
+          "rendered_size": [
+            169,
+            170
+          ],
+          "cell_position": [
+            11,
+            26
+          ]
+        },
+        {
+          "column": 7,
+          "source_frame": 23,
+          "mirrored": false,
+          "rendered_size": [
+            169,
+            147
+          ],
+          "cell_position": [
+            11,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "frames": [
+        255,
+        256,
+        257,
+        259
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "row": 3,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 255,
+          "mirrored": false,
+          "rendered_size": [
+            109,
+            180
+          ],
+          "cell_position": [
+            41,
+            20
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 256,
+          "mirrored": false,
+          "rendered_size": [
+            109,
+            185
+          ],
+          "cell_position": [
+            41,
+            15
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 257,
+          "mirrored": false,
+          "rendered_size": [
+            110,
+            184
+          ],
+          "cell_position": [
+            41,
+            16
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 259,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            168
+          ],
+          "cell_position": [
+            43,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "frames": [
+        332,
+        334,
+        336,
+        338,
+        343
+      ],
+      "bottoms": [
+        200,
+        183,
+        142,
+        174,
+        200
+      ],
+      "note": "anticipation, launch, inverted apex, descent, settle",
+      "row": 4,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 332,
+          "mirrored": false,
+          "rendered_size": [
+            122,
+            119
+          ],
+          "cell_position": [
+            35,
+            81
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 334,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            34
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 336,
+          "mirrored": false,
+          "rendered_size": [
+            96,
+            95
+          ],
+          "cell_position": [
+            48,
+            47
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 338,
+          "mirrored": false,
+          "rendered_size": [
+            102,
+            105
+          ],
+          "cell_position": [
+            45,
+            69
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 343,
+          "mirrored": false,
+          "rendered_size": [
+            170,
+            146
+          ],
+          "cell_position": [
+            11,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "frames": [
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        232
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "row": 5,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 224,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            51
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 225,
+          "mirrored": false,
+          "rendered_size": [
+            115,
+            149
+          ],
+          "cell_position": [
+            38,
+            51
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 226,
+          "mirrored": false,
+          "rendered_size": [
+            137,
+            146
+          ],
+          "cell_position": [
+            27,
+            54
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 227,
+          "mirrored": false,
+          "rendered_size": [
+            149,
+            143
+          ],
+          "cell_position": [
+            21,
+            57
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 228,
+          "mirrored": false,
+          "rendered_size": [
+            150,
+            138
+          ],
+          "cell_position": [
+            21,
+            62
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 229,
+          "mirrored": false,
+          "rendered_size": [
+            130,
+            141
+          ],
+          "cell_position": [
+            31,
+            59
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 230,
+          "mirrored": false,
+          "rendered_size": [
+            113,
+            137
+          ],
+          "cell_position": [
+            39,
+            63
+          ]
+        },
+        {
+          "column": 7,
+          "source_frame": 232,
+          "mirrored": false,
+          "rendered_size": [
+            103,
+            119
+          ],
+          "cell_position": [
+            44,
+            81
+          ]
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "frames": [
+        40,
+        42,
+        44,
+        45,
+        46,
+        47
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "row": 6,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 40,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 42,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            151
+          ],
+          "cell_position": [
+            43,
+            49
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 44,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            150
+          ],
+          "cell_position": [
+            43,
+            50
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 45,
+          "mirrored": false,
+          "rendered_size": [
+            103,
+            149
+          ],
+          "cell_position": [
+            44,
+            51
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 46,
+          "mirrored": false,
+          "rendered_size": [
+            103,
+            149
+          ],
+          "cell_position": [
+            44,
+            51
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 47,
+          "mirrored": false,
+          "rendered_size": [
+            180,
+            149
+          ],
+          "cell_position": [
+            6,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "frames": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "note": "authentic beat sequence used as active processing",
+      "row": 7,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 101,
+          "mirrored": false,
+          "rendered_size": [
+            109,
+            149
+          ],
+          "cell_position": [
+            41,
+            51
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 102,
+          "mirrored": false,
+          "rendered_size": [
+            117,
+            149
+          ],
+          "cell_position": [
+            37,
+            51
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 103,
+          "mirrored": false,
+          "rendered_size": [
+            146,
+            147
+          ],
+          "cell_position": [
+            23,
+            53
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 104,
+          "mirrored": false,
+          "rendered_size": [
+            149,
+            146
+          ],
+          "cell_position": [
+            21,
+            54
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 105,
+          "mirrored": false,
+          "rendered_size": [
+            129,
+            146
+          ],
+          "cell_position": [
+            31,
+            54
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 106,
+          "mirrored": false,
+          "rendered_size": [
+            145,
+            146
+          ],
+          "cell_position": [
+            23,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "frames": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "row": 8,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 242,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            149
+          ],
+          "cell_position": [
+            43,
+            51
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 243,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            51
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 244,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            149
+          ],
+          "cell_position": [
+            42,
+            51
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 245,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            147
+          ],
+          "cell_position": [
+            42,
+            53
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 246,
+          "mirrored": false,
+          "rendered_size": [
+            107,
+            146
+          ],
+          "cell_position": [
+            42,
+            54
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 247,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            146
+          ],
+          "cell_position": [
+            43,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "state": "look-000-157.5",
+      "frames": [
+        271,
+        259,
+        260,
+        327,
+        330,
+        329,
+        328,
+        322
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "degrees": [
+        0,
+        22.5,
+        45,
+        67.5,
+        90,
+        112.5,
+        135,
+        157.5
+      ],
+      "row": 9,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 271,
+          "mirrored": false,
+          "rendered_size": [
+            102,
+            193
+          ],
+          "cell_position": [
+            45,
+            7
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 259,
+          "mirrored": false,
+          "rendered_size": [
+            106,
+            168
+          ],
+          "cell_position": [
+            43,
+            32
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 260,
+          "mirrored": false,
+          "rendered_size": [
+            100,
+            147
+          ],
+          "cell_position": [
+            46,
+            53
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 327,
+          "mirrored": false,
+          "rendered_size": [
+            162,
+            149
+          ],
+          "cell_position": [
+            15,
+            51
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 330,
+          "mirrored": false,
+          "rendered_size": [
+            154,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 329,
+          "mirrored": false,
+          "rendered_size": [
+            153,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 328,
+          "mirrored": false,
+          "rendered_size": [
+            153,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 7,
+          "source_frame": 322,
+          "mirrored": false,
+          "rendered_size": [
+            117,
+            147
+          ],
+          "cell_position": [
+            37,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "state": "look-180-337.5",
+      "frames": [
+        323,
+        322,
+        328,
+        329,
+        330,
+        327,
+        260,
+        259
+      ],
+      "bottoms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "flips": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "degrees": [
+        180,
+        202.5,
+        225,
+        247.5,
+        270,
+        292.5,
+        315,
+        337.5
+      ],
+      "row": 10,
+      "cells": [
+        {
+          "column": 0,
+          "source_frame": 323,
+          "mirrored": false,
+          "rendered_size": [
+            142,
+            145
+          ],
+          "cell_position": [
+            25,
+            55
+          ]
+        },
+        {
+          "column": 1,
+          "source_frame": 322,
+          "mirrored": true,
+          "rendered_size": [
+            117,
+            147
+          ],
+          "cell_position": [
+            37,
+            53
+          ]
+        },
+        {
+          "column": 2,
+          "source_frame": 328,
+          "mirrored": true,
+          "rendered_size": [
+            153,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 3,
+          "source_frame": 329,
+          "mirrored": true,
+          "rendered_size": [
+            153,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 4,
+          "source_frame": 330,
+          "mirrored": true,
+          "rendered_size": [
+            154,
+            149
+          ],
+          "cell_position": [
+            19,
+            51
+          ]
+        },
+        {
+          "column": 5,
+          "source_frame": 327,
+          "mirrored": true,
+          "rendered_size": [
+            162,
+            149
+          ],
+          "cell_position": [
+            15,
+            51
+          ]
+        },
+        {
+          "column": 6,
+          "source_frame": 260,
+          "mirrored": true,
+          "rendered_size": [
+            100,
+            147
+          ],
+          "cell_position": [
+            46,
+            53
+          ]
+        },
+        {
+          "column": 7,
+          "source_frame": 259,
+          "mirrored": true,
+          "rendered_size": [
+            106,
+            168
+          ],
+          "cell_position": [
+            43,
+            32
+          ]
+        }
+      ]
+    }
+  ]
+}
